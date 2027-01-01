@@ -1,0 +1,740 @@
+[
+{
+"word": "OTP",
+"start": 0.22,
+"end": 0.48,
+"score": -0.39
+},
+{
+"word": "చెప్పి",
+"start": 0.6,
+"end": 0.86,
+"score": -0.0
+},
+{
+"word": "మోసపోతే,",
+"start": 0.9,
+"end": 1.54,
+"score": -0.02
+},
+{
+"word": "పోయిన",
+"start": 1.7,
+"end": 1.98,
+"score": -0.02
+},
+{
+"word": "money",
+"start": 2.02,
+"end": 2.2,
+"score": -3.12
+},
+{
+"word": "తిరిగి",
+"start": 2.26,
+"end": 2.48,
+"score": -0.49
+},
+{
+"word": "వస్తుందా?",
+"start": 2.5,
+"end": 2.96,
+"score": -0.33
+},
+{
+"word": "January",
+"start": 3.56,
+"end": 3.96,
+"score": -0.83
+},
+{
+"word": "first",
+"start": 4.02,
+"end": 4.3,
+"score": -0.73
+},
+{
+"word": "నుంచి",
+"start": 4.34,
+"end": 4.54,
+"score": -0.01
+},
+{
+"word": "వస్తుంది,",
+"start": 4.56,
+"end": 5.0,
+"score": -0.01
+},
+{
+"word": "కానీ",
+"start": 5.3,
+"end": 5.54,
+"score": -0.5
+},
+{
+"word": "మొత్తం",
+"start": 5.56,
+"end": 5.9,
+"score": -0.0
+},
+{
+"word": "కాదు.",
+"start": 5.94,
+"end": 6.18,
+"score": -0.04
+},
+{
+"word": "RBI",
+"start": 6.72,
+"end": 6.86,
+"score": -0.26
+},
+{
+"word": "కొత్త",
+"start": 7.06,
+"end": 7.32,
+"score": -0.02
+},
+{
+"word": "rule",
+"start": 7.36,
+"end": 7.54,
+"score": -1.43
+},
+{
+"word": "ప్రకారం,",
+"start": 7.56,
+"end": 8.0,
+"score": -0.0
+},
+{
+"word": "ten",
+"start": 8.38,
+"end": 8.52,
+"score": -2.3
+},
+{
+"word": "thousand",
+"start": 8.6,
+"end": 8.94,
+"score": -1.85
+},
+{
+"word": "పోతే,",
+"start": 8.96,
+"end": 9.34,
+"score": -0.05
+},
+{
+"word": "eight",
+"start": 9.76,
+"end": 9.98,
+"score": -4.51
+},
+{
+"word": "thousand",
+"start": 10.02,
+"end": 10.34,
+"score": -4.26
+},
+{
+"word": "five",
+"start": 10.38,
+"end": 10.6,
+"score": -3.65
+},
+{
+"word": "hundred",
+"start": 10.62,
+"end": 10.86,
+"score": -5.1
+},
+{
+"word": "వరకు",
+"start": 10.88,
+"end": 11.12,
+"score": -0.05
+},
+{
+"word": "bank",
+"start": 11.2,
+"end": 11.44,
+"score": -1.06
+},
+{
+"word": "తిరిగి",
+"start": 11.48,
+"end": 11.72,
+"score": -0.04
+},
+{
+"word": "ఇస్తుంది.",
+"start": 11.74,
+"end": 12.1,
+"score": -0.39
+},
+{
+"word": "Maximum",
+"start": 12.56,
+"end": 13.06,
+"score": -0.79
+},
+{
+"word": "twenty",
+"start": 13.08,
+"end": 13.36,
+"score": -3.4
+},
+{
+"word": "five",
+"start": 13.38,
+"end": 13.54,
+"score": -5.0
+},
+{
+"word": "thousand,",
+"start": 13.56,
+"end": 13.9,
+"score": -3.75
+},
+{
+"word": "అది",
+"start": 14.24,
+"end": 14.38,
+"score": -0.01
+},
+{
+"word": "కూడా",
+"start": 14.4,
+"end": 14.66,
+"score": -0.2
+},
+{
+"word": "life",
+"start": 14.7,
+"end": 14.94,
+"score": -1.98
+},
+{
+"word": "లో",
+"start": 14.98,
+"end": 15.08,
+"score": -0.04
+},
+{
+"word": "ఒక్కసారే.",
+"start": 15.1,
+"end": 15.6,
+"score": -0.04
+},
+{
+"word": "But",
+"start": 15.9,
+"end": 16.02,
+"score": -1.62
+},
+{
+"word": "fifty",
+"start": 16.04,
+"end": 16.42,
+"score": -2.06
+},
+{
+"word": "thousand",
+"start": 16.46,
+"end": 16.76,
+"score": -4.09
+},
+{
+"word": "కంటే",
+"start": 16.78,
+"end": 17.06,
+"score": -0.06
+},
+{
+"word": "ఎక్కువ",
+"start": 17.1,
+"end": 17.4,
+"score": -0.02
+},
+{
+"word": "పోతే,",
+"start": 17.44,
+"end": 17.8,
+"score": -0.02
+},
+{
+"word": "ఈ",
+"start": 18.26,
+"end": 18.34,
+"score": -0.05
+},
+{
+"word": "rule",
+"start": 18.4,
+"end": 18.6,
+"score": -1.28
+},
+{
+"word": "మీకు",
+"start": 18.62,
+"end": 18.8,
+"score": -0.01
+},
+{
+"word": "వర్తించదు.",
+"start": 18.82,
+"end": 19.34,
+"score": -0.02
+},
+{
+"word": "ఇంకో",
+"start": 19.76,
+"end": 20.0,
+"score": -0.04
+},
+{
+"word": "condition",
+"start": 20.02,
+"end": 20.4,
+"score": -2.94
+},
+{
+"word": "కూడా",
+"start": 20.44,
+"end": 20.66,
+"score": -0.09
+},
+{
+"word": "ఉంది.",
+"start": 20.7,
+"end": 20.88,
+"score": -0.0
+},
+{
+"word": "Fraud",
+"start": 21.54,
+"end": 21.78,
+"score": -1.88
+},
+{
+"word": "జరిగిన",
+"start": 21.86,
+"end": 22.2,
+"score": -0.04
+},
+{
+"word": "five",
+"start": 22.3,
+"end": 22.64,
+"score": -1.31
+},
+{
+"word": "days",
+"start": 22.68,
+"end": 22.9,
+"score": -0.66
+},
+{
+"word": "లోపు,",
+"start": 22.98,
+"end": 23.24,
+"score": -0.0
+},
+{
+"word": "one",
+"start": 23.56,
+"end": 23.64,
+"score": -5.62
+},
+{
+"word": "nine",
+"start": 23.92,
+"end": 24.22,
+"score": -1.59
+},
+{
+"word": "three",
+"start": 24.24,
+"end": 24.42,
+"score": -4.12
+},
+{
+"word": "zero",
+"start": 24.48,
+"end": 24.7,
+"score": -1.27
+},
+{
+"word": "కి,",
+"start": 24.8,
+"end": 24.88,
+"score": -0.13
+},
+{
+"word": "మీ",
+"start": 25.26,
+"end": 25.42,
+"score": -0.03
+},
+{
+"word": "bank",
+"start": 25.5,
+"end": 25.76,
+"score": -0.9
+},
+{
+"word": "కి,",
+"start": 25.82,
+"end": 25.92,
+"score": -0.01
+},
+{
+"word": "రెండిటికీ",
+"start": 26.42,
+"end": 26.92,
+"score": -0.18
+},
+{
+"word": "complaint",
+"start": 26.94,
+"end": 27.3,
+"score": -1.43
+},
+{
+"word": "చేయాలి.",
+"start": 27.34,
+"end": 27.68,
+"score": -0.07
+},
+{
+"word": "ఒక్కటి",
+"start": 28.08,
+"end": 28.48,
+"score": -0.01
+},
+{
+"word": "miss",
+"start": 28.52,
+"end": 28.7,
+"score": -0.1
+},
+{
+"word": "అయినా",
+"start": 28.76,
+"end": 28.98,
+"score": -0.78
+},
+{
+"word": "ఈ",
+"start": 29.02,
+"end": 29.08,
+"score": -0.21
+},
+{
+"word": "money",
+"start": 29.12,
+"end": 29.32,
+"score": -2.46
+},
+{
+"word": "రాదు.",
+"start": 29.38,
+"end": 29.62,
+"score": -0.06
+},
+{
+"word": "So",
+"start": 30.02,
+"end": 30.12,
+"score": -0.01
+},
+{
+"word": "money",
+"start": 30.26,
+"end": 30.5,
+"score": -1.92
+},
+{
+"word": "పోయిన",
+"start": 30.56,
+"end": 30.84,
+"score": -0.08
+},
+{
+"word": "వెంటనే,",
+"start": 30.92,
+"end": 31.4,
+"score": -0.02
+},
+{
+"word": "ముందు",
+"start": 31.8,
+"end": 32.04,
+"score": -0.0
+},
+{
+"word": "one",
+"start": 32.2,
+"end": 32.34,
+"score": -2.83
+},
+{
+"word": "nine",
+"start": 32.36,
+"end": 32.54,
+"score": -2.02
+},
+{
+"word": "three",
+"start": 32.56,
+"end": 32.72,
+"score": -3.29
+},
+{
+"word": "zero",
+"start": 32.74,
+"end": 32.92,
+"score": -1.42
+},
+{
+"word": "కి",
+"start": 32.98,
+"end": 33.04,
+"score": -0.14
+},
+{
+"word": "call",
+"start": 33.1,
+"end": 33.3,
+"score": -1.43
+},
+{
+"word": "చేయండి,",
+"start": 33.36,
+"end": 33.74,
+"score": -0.08
+},
+{
+"word": "తర్వాత",
+"start": 34.12,
+"end": 34.5,
+"score": -0.08
+},
+{
+"word": "bank",
+"start": 34.54,
+"end": 34.78,
+"score": -1.26
+},
+{
+"word": "కి",
+"start": 34.88,
+"end": 34.94,
+"score": -0.02
+},
+{
+"word": "చెప్పి",
+"start": 34.98,
+"end": 35.28,
+"score": -0.0
+},
+{
+"word": "account",
+"start": 35.4,
+"end": 35.68,
+"score": -2.72
+},
+{
+"word": "block",
+"start": 35.7,
+"end": 35.88,
+"score": -1.18
+},
+{
+"word": "చేయించండి.",
+"start": 35.94,
+"end": 36.5,
+"score": -0.01
+},
+{
+"word": "ఎంత",
+"start": 36.96,
+"end": 37.26,
+"score": -0.0
+},
+{
+"word": "fast",
+"start": 37.34,
+"end": 37.62,
+"score": -1.26
+},
+{
+"word": "గా",
+"start": 37.7,
+"end": 37.8,
+"score": -0.04
+},
+{
+"word": "చెప్తే,",
+"start": 37.82,
+"end": 38.2,
+"score": -0.09
+},
+{
+"word": "ఆ",
+"start": 38.56,
+"end": 38.64,
+"score": -0.0
+},
+{
+"word": "money",
+"start": 38.68,
+"end": 38.9,
+"score": -2.55
+},
+{
+"word": "ని",
+"start": 38.94,
+"end": 39.0,
+"score": -0.06
+},
+{
+"word": "మధ్యలోనే",
+"start": 39.06,
+"end": 39.6,
+"score": -0.06
+},
+{
+"word": "ఆపే",
+"start": 39.66,
+"end": 39.9,
+"score": -0.01
+},
+{
+"word": "chance",
+"start": 39.96,
+"end": 40.28,
+"score": -1.27
+},
+{
+"word": "అంత",
+"start": 40.42,
+"end": 40.68,
+"score": -0.51
+},
+{
+"word": "ఎక్కువ.",
+"start": 40.7,
+"end": 41.0,
+"score": -0.01
+},
+{
+"word": "ఈ",
+"start": 41.4,
+"end": 41.48,
+"score": -0.0
+},
+{
+"word": "video",
+"start": 41.52,
+"end": 41.78,
+"score": -1.93
+},
+{
+"word": "ని",
+"start": 41.88,
+"end": 41.92,
+"score": -0.13
+},
+{
+"word": "ఇప్పుడే",
+"start": 42.04,
+"end": 42.4,
+"score": -0.03
+},
+{
+"word": "మీ",
+"start": 42.42,
+"end": 42.5,
+"score": -0.42
+},
+{
+"word": "అమ్మ",
+"start": 42.54,
+"end": 42.7,
+"score": -0.02
+},
+{
+"word": "నాన్నకి",
+"start": 42.76,
+"end": 43.04,
+"score": -0.82
+},
+{
+"word": "share",
+"start": 43.08,
+"end": 43.24,
+"score": -2.01
+},
+{
+"word": "చేయండి.",
+"start": 43.34,
+"end": 43.72,
+"score": -0.03
+},
+{
+"word": "మీ",
+"start": 44.28,
+"end": 44.42,
+"score": -0.0
+},
+{
+"word": "money",
+"start": 44.48,
+"end": 44.68,
+"score": -2.34
+},
+{
+"word": "ని",
+"start": 44.74,
+"end": 44.8,
+"score": -0.01
+},
+{
+"word": "కాపాడే",
+"start": 44.84,
+"end": 45.3,
+"score": -0.05
+},
+{
+"word": "ఇలాంటి",
+"start": 45.38,
+"end": 45.7,
+"score": -0.22
+},
+{
+"word": "videos",
+"start": 45.72,
+"end": 46.04,
+"score": -1.87
+},
+{
+"word": "కోసం",
+"start": 46.1,
+"end": 46.36,
+"score": -0.0
+},
+{
+"word": "follow",
+"start": 46.4,
+"end": 46.74,
+"score": -1.6
+},
+{
+"word": "అవ్వండి.",
+"start": 46.76,
+"end": 47.36,
+"score": -0.15
+}
+]

@@ -1,0 +1,818 @@
+[
+{
+"word": "RCB",
+"start": 0.28,
+"end": 0.52,
+"score": -0.62
+},
+{
+"word": "ని",
+"start": 0.64,
+"end": 0.68,
+"score": -0.14
+},
+{
+"word": "అమ్మేశారు.",
+"start": 0.74,
+"end": 1.22,
+"score": -0.05
+},
+{
+"word": "Price,",
+"start": 1.6,
+"end": 1.98,
+"score": -0.99
+},
+{
+"word": "sixteen",
+"start": 2.0,
+"end": 2.3,
+"score": -4.24
+},
+{
+"word": "thousand",
+"start": 2.86,
+"end": 3.72,
+"score": -1.77
+},
+{
+"word": "six",
+"start": 3.76,
+"end": 4.14,
+"score": -1.28
+},
+{
+"word": "hundred",
+"start": 4.16,
+"end": 4.42,
+"score": -3.25
+},
+{
+"word": "sixty",
+"start": 4.44,
+"end": 4.6,
+"score": -5.02
+},
+{
+"word": "crores.",
+"start": 4.62,
+"end": 4.8,
+"score": -5.73
+},
+{
+"word": "IPL",
+"start": 4.96,
+"end": 5.22,
+"score": -0.21
+},
+{
+"word": "history",
+"start": 5.26,
+"end": 5.56,
+"score": -1.05
+},
+{
+"word": "లోనే",
+"start": 5.64,
+"end": 5.88,
+"score": -0.02
+},
+{
+"word": "ఇది",
+"start": 5.9,
+"end": 6.02,
+"score": -0.01
+},
+{
+"word": "highest.",
+"start": 6.08,
+"end": 6.5,
+"score": -1.14
+},
+{
+"word": "Same",
+"start": 6.94,
+"end": 7.14,
+"score": -2.04
+},
+{
+"word": "team",
+"start": 7.32,
+"end": 7.52,
+"score": -1.45
+},
+{
+"word": "ని",
+"start": 7.58,
+"end": 7.66,
+"score": -0.01
+},
+{
+"word": "two",
+"start": 7.78,
+"end": 7.92,
+"score": -3.88
+},
+{
+"word": "thousand",
+"start": 7.96,
+"end": 8.26,
+"score": -4.81
+},
+{
+"word": "eight",
+"start": 8.4,
+"end": 8.62,
+"score": -3.91
+},
+{
+"word": "లో",
+"start": 8.64,
+"end": 8.78,
+"score": -0.01
+},
+{
+"word": "Vijay",
+"start": 8.86,
+"end": 9.1,
+"score": -0.01
+},
+{
+"word": "Mallya",
+"start": 9.16,
+"end": 9.38,
+"score": -0.38
+},
+{
+"word": "కొన్నప్పుడు,",
+"start": 9.46,
+"end": 9.94,
+"score": -0.04
+},
+{
+"word": "price",
+"start": 10.38,
+"end": 10.7,
+"score": -1.19
+},
+{
+"word": "దాదాపు",
+"start": 10.72,
+"end": 11.12,
+"score": -0.01
+},
+{
+"word": "four",
+"start": 11.2,
+"end": 11.4,
+"score": -3.54
+},
+{
+"word": "hundred",
+"start": 11.44,
+"end": 11.64,
+"score": -6.58
+},
+{
+"word": "fifty",
+"start": 11.68,
+"end": 11.92,
+"score": -3.02
+},
+{
+"word": "crores",
+"start": 11.98,
+"end": 12.26,
+"score": -1.04
+},
+{
+"word": "మాత్రమే.",
+"start": 12.34,
+"end": 12.8,
+"score": -0.05
+},
+{
+"word": "అది",
+"start": 13.14,
+"end": 13.28,
+"score": -0.04
+},
+{
+"word": "కూడా",
+"start": 13.3,
+"end": 13.52,
+"score": -0.27
+},
+{
+"word": "cricket",
+"start": 13.54,
+"end": 13.8,
+"score": -1.38
+},
+{
+"word": "మీద",
+"start": 13.86,
+"end": 14.0,
+"score": -0.52
+},
+{
+"word": "ఇష్టంతో",
+"start": 14.02,
+"end": 14.42,
+"score": -0.06
+},
+{
+"word": "కాదు,",
+"start": 14.46,
+"end": 14.72,
+"score": -0.01
+},
+{
+"word": "తన",
+"start": 15.1,
+"end": 15.26,
+"score": -0.01
+},
+{
+"word": "whisky",
+"start": 15.32,
+"end": 15.6,
+"score": -1.74
+},
+{
+"word": "brand",
+"start": 15.7,
+"end": 15.94,
+"score": -0.88
+},
+{
+"word": "ని",
+"start": 16.04,
+"end": 16.08,
+"score": -0.05
+},
+{
+"word": "promote",
+"start": 16.14,
+"end": 16.52,
+"score": -1.31
+},
+{
+"word": "చేయడానికి",
+"start": 16.54,
+"end": 17.06,
+"score": -0.04
+},
+{
+"word": "అని",
+"start": 17.18,
+"end": 17.3,
+"score": -0.02
+},
+{
+"word": "ఆయనే",
+"start": 17.38,
+"end": 17.66,
+"score": -0.06
+},
+{
+"word": "చెప్పాడు.",
+"start": 17.68,
+"end": 18.08,
+"score": -0.14
+},
+{
+"word": "ఇప్పుడు",
+"start": 18.4,
+"end": 18.64,
+"score": -0.05
+},
+{
+"word": "అదే",
+"start": 18.72,
+"end": 18.96,
+"score": -0.01
+},
+{
+"word": "team",
+"start": 19.06,
+"end": 19.24,
+"score": -1.65
+},
+{
+"word": "ని",
+"start": 19.32,
+"end": 19.38,
+"score": -0.01
+},
+{
+"word": "Aditya",
+"start": 19.66,
+"end": 19.98,
+"score": -0.07
+},
+{
+"word": "Birla",
+"start": 20.04,
+"end": 20.3,
+"score": -0.11
+},
+{
+"word": "Group,",
+"start": 20.36,
+"end": 20.64,
+"score": -0.64
+},
+{
+"word": "ఇంకో",
+"start": 20.92,
+"end": 21.18,
+"score": -0.02
+},
+{
+"word": "మూడు",
+"start": 21.24,
+"end": 21.46,
+"score": -0.04
+},
+{
+"word": "companies",
+"start": 21.48,
+"end": 21.92,
+"score": -1.15
+},
+{
+"word": "కలిసి",
+"start": 21.96,
+"end": 22.24,
+"score": -0.09
+},
+{
+"word": "కొన్నాయి.",
+"start": 22.28,
+"end": 22.62,
+"score": -0.01
+},
+{
+"word": "But",
+"start": 23.1,
+"end": 23.18,
+"score": -2.32
+},
+{
+"word": "RCB",
+"start": 23.48,
+"end": 23.74,
+"score": -0.44
+},
+{
+"word": "కి",
+"start": 23.88,
+"end": 23.96,
+"score": -0.04
+},
+{
+"word": "ఒక్క",
+"start": 24.12,
+"end": 24.36,
+"score": -0.04
+},
+{
+"word": "year",
+"start": 24.48,
+"end": 24.6,
+"score": -1.23
+},
+{
+"word": "లో",
+"start": 24.66,
+"end": 24.76,
+"score": -0.01
+},
+{
+"word": "వచ్చే",
+"start": 24.78,
+"end": 25.06,
+"score": -0.04
+},
+{
+"word": "income",
+"start": 25.12,
+"end": 25.46,
+"score": -1.57
+},
+{
+"word": "దాదాపు",
+"start": 25.52,
+"end": 25.96,
+"score": -0.01
+},
+{
+"word": "five",
+"start": 26.06,
+"end": 26.3,
+"score": -2.89
+},
+{
+"word": "hundred",
+"start": 26.34,
+"end": 26.58,
+"score": -4.73
+},
+{
+"word": "forty",
+"start": 26.62,
+"end": 26.86,
+"score": -2.33
+},
+{
+"word": "five",
+"start": 26.9,
+"end": 27.08,
+"score": -1.87
+},
+{
+"word": "crores.",
+"start": 27.1,
+"end": 27.42,
+"score": -0.95
+},
+{
+"word": "అంటే",
+"start": 27.82,
+"end": 28.06,
+"score": -0.06
+},
+{
+"word": "ఇదే",
+"start": 28.18,
+"end": 28.42,
+"score": -0.01
+},
+{
+"word": "income",
+"start": 28.48,
+"end": 28.76,
+"score": -1.85
+},
+{
+"word": "వస్తూ",
+"start": 28.78,
+"end": 29.1,
+"score": -0.02
+},
+{
+"word": "ఉంటే,",
+"start": 29.16,
+"end": 29.46,
+"score": -0.0
+},
+{
+"word": "పెట్టిన",
+"start": 29.8,
+"end": 30.16,
+"score": -0.09
+},
+{
+"word": "money",
+"start": 30.2,
+"end": 30.4,
+"score": -2.26
+},
+{
+"word": "తిరిగి",
+"start": 30.46,
+"end": 30.72,
+"score": -0.05
+},
+{
+"word": "రావడానికే",
+"start": 30.74,
+"end": 31.28,
+"score": -0.15
+},
+{
+"word": "thirty",
+"start": 31.36,
+"end": 31.72,
+"score": -1.11
+},
+{
+"word": "years",
+"start": 31.74,
+"end": 31.9,
+"score": -1.56
+},
+{
+"word": "పడుతుంది.",
+"start": 31.96,
+"end": 32.38,
+"score": -0.04
+},
+{
+"word": "మరి",
+"start": 32.7,
+"end": 32.84,
+"score": -0.01
+},
+{
+"word": "ఎందుకు",
+"start": 32.88,
+"end": 33.12,
+"score": -0.17
+},
+{
+"word": "కొన్నారు?",
+"start": 33.14,
+"end": 33.52,
+"score": -0.09
+},
+{
+"word": "ఎందుకంటే",
+"start": 34.14,
+"end": 34.68,
+"score": -0.01
+},
+{
+"word": "IPL",
+"start": 34.92,
+"end": 35.22,
+"score": -0.19
+},
+{
+"word": "లో",
+"start": 35.28,
+"end": 35.38,
+"score": -0.01
+},
+{
+"word": "ఉన్నవి",
+"start": 35.4,
+"end": 35.64,
+"score": -0.01
+},
+{
+"word": "పది",
+"start": 35.74,
+"end": 35.94,
+"score": -0.09
+},
+{
+"word": "teams",
+"start": 36.0,
+"end": 36.22,
+"score": -1.3
+},
+{
+"word": "మాత్రమే.",
+"start": 36.3,
+"end": 36.72,
+"score": -0.01
+},
+{
+"word": "ఎన్ని",
+"start": 37.06,
+"end": 37.3,
+"score": -0.01
+},
+{
+"word": "crores",
+"start": 37.36,
+"end": 37.7,
+"score": -1.53
+},
+{
+"word": "ఉన్నా,",
+"start": 37.74,
+"end": 38.02,
+"score": -0.2
+},
+{
+"word": "మీ",
+"start": 38.38,
+"end": 38.48,
+"score": -0.03
+},
+{
+"word": "ఇష్టం",
+"start": 38.52,
+"end": 38.78,
+"score": -0.11
+},
+{
+"word": "వచ్చినప్పుడు",
+"start": 38.8,
+"end": 39.26,
+"score": -0.08
+},
+{
+"word": "కొత్త",
+"start": 39.28,
+"end": 39.5,
+"score": -0.05
+},
+{
+"word": "team",
+"start": 39.56,
+"end": 39.68,
+"score": -2.56
+},
+{
+"word": "start",
+"start": 39.72,
+"end": 39.98,
+"score": -1.04
+},
+{
+"word": "చేయలేరు.",
+"start": 40.04,
+"end": 40.44,
+"score": -0.09
+},
+{
+"word": "So",
+"start": 40.76,
+"end": 40.86,
+"score": -0.01
+},
+{
+"word": "వాళ్ళు",
+"start": 40.98,
+"end": 41.26,
+"score": -0.05
+},
+{
+"word": "కొన్నది",
+"start": 41.28,
+"end": 41.64,
+"score": -0.13
+},
+{
+"word": "ఈరోజు",
+"start": 41.82,
+"end": 42.14,
+"score": -0.36
+},
+{
+"word": "income",
+"start": 42.16,
+"end": 42.46,
+"score": -1.56
+},
+{
+"word": "ని",
+"start": 42.5,
+"end": 42.54,
+"score": -0.03
+},
+{
+"word": "కాదు,",
+"start": 42.58,
+"end": 42.82,
+"score": -0.03
+},
+{
+"word": "RCB",
+"start": 43.26,
+"end": 43.5,
+"score": -0.92
+},
+{
+"word": "fans",
+"start": 43.74,
+"end": 43.96,
+"score": -1.47
+},
+{
+"word": "ని.",
+"start": 44.04,
+"end": 44.12,
+"score": -0.03
+},
+{
+"word": "మీ",
+"start": 44.46,
+"end": 44.6,
+"score": -0.0
+},
+{
+"word": "friends",
+"start": 44.66,
+"end": 44.92,
+"score": -2.04
+},
+{
+"word": "లో",
+"start": 45.0,
+"end": 45.1,
+"score": -0.05
+},
+{
+"word": "పెద్ద",
+"start": 45.14,
+"end": 45.38,
+"score": -0.01
+},
+{
+"word": "RCB",
+"start": 45.52,
+"end": 45.76,
+"score": -0.85
+},
+{
+"word": "fan",
+"start": 45.96,
+"end": 46.08,
+"score": -2.44
+},
+{
+"word": "కి",
+"start": 46.16,
+"end": 46.24,
+"score": -0.01
+},
+{
+"word": "ఈ",
+"start": 46.44,
+"end": 46.52,
+"score": -0.0
+},
+{
+"word": "video",
+"start": 46.58,
+"end": 46.82,
+"score": -2.04
+},
+{
+"word": "ఇప్పుడే",
+"start": 46.92,
+"end": 47.2,
+"score": -0.05
+},
+{
+"word": "share",
+"start": 47.24,
+"end": 47.36,
+"score": -2.36
+},
+{
+"word": "చేయండి.",
+"start": 47.5,
+"end": 47.88,
+"score": -0.11
+},
+{
+"word": "Cricket",
+"start": 48.16,
+"end": 48.44,
+"score": -1.39
+},
+{
+"word": "వెనక",
+"start": 48.5,
+"end": 48.72,
+"score": -0.06
+},
+{
+"word": "ఉన్న",
+"start": 48.78,
+"end": 48.92,
+"score": -0.01
+},
+{
+"word": "ఇలాంటి",
+"start": 49.0,
+"end": 49.3,
+"score": -0.01
+},
+{
+"word": "money",
+"start": 49.34,
+"end": 49.52,
+"score": -2.71
+},
+{
+"word": "stories",
+"start": 49.58,
+"end": 49.92,
+"score": -0.99
+},
+{
+"word": "కోసం",
+"start": 49.96,
+"end": 50.24,
+"score": -0.02
+},
+{
+"word": "follow",
+"start": 50.28,
+"end": 50.58,
+"score": -1.86
+},
+{
+"word": "అవ్వండి.",
+"start": 50.6,
+"end": 51.2,
+"score": -0.16
+}
+]

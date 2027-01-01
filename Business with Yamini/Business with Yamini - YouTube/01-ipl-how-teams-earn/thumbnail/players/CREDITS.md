@@ -1,0 +1,2 @@
+- player-kohli-2015.jpg: File:Virat Kohli at the 2015 IPL opening ceremony.jpg (commons) | CC BY 3.0 | Bollywood Hungama | https://commons.wikimedia.org/wiki/File:Virat_Kohli_at_the_2015_IPL_opening_ceremony.jpg
+- player-dhoni-2023.jpg: File:MS Dhoni (Prabhav '23 - RiGI 2023).jpg (commons) | CC BY 3.0 | RIGI | https://commons.wikimedia.org/wiki/File:MS_Dhoni_(Prabhav_%2723_-_RiGI_2023).jpg

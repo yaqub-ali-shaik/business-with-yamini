@@ -1,0 +1,740 @@
+[
+{
+"word": "Movie",
+"start": 0.18,
+"end": 0.44,
+"score": -1.39
+},
+{
+"word": "ticket",
+"start": 0.5,
+"end": 0.72,
+"score": -0.96
+},
+{
+"word": "కి",
+"start": 0.82,
+"end": 0.88,
+"score": -0.01
+},
+{
+"word": "మీరు",
+"start": 0.92,
+"end": 1.08,
+"score": -0.01
+},
+{
+"word": "hundred",
+"start": 1.16,
+"end": 1.44,
+"score": -1.77
+},
+{
+"word": "rupees",
+"start": 1.5,
+"end": 1.74,
+"score": -1.43
+},
+{
+"word": "pay",
+"start": 1.78,
+"end": 1.9,
+"score": -1.11
+},
+{
+"word": "చేస్తే,",
+"start": 1.98,
+"end": 2.4,
+"score": -0.03
+},
+{
+"word": "producer",
+"start": 2.76,
+"end": 3.18,
+"score": -0.91
+},
+{
+"word": "కి",
+"start": 3.22,
+"end": 3.26,
+"score": -1.25
+},
+{
+"word": "ఎంత",
+"start": 3.28,
+"end": 3.46,
+"score": -0.04
+},
+{
+"word": "వెళ్తుంది?",
+"start": 3.5,
+"end": 3.92,
+"score": -0.71
+},
+{
+"word": "Twenty",
+"start": 4.26,
+"end": 4.64,
+"score": -2.18
+},
+{
+"word": "eight",
+"start": 4.66,
+"end": 4.82,
+"score": -4.81
+},
+{
+"word": "rupees",
+"start": 4.84,
+"end": 5.08,
+"score": -1.45
+},
+{
+"word": "మాత్రమే.",
+"start": 5.14,
+"end": 5.56,
+"score": -0.2
+},
+{
+"word": "ఈ",
+"start": 5.88,
+"end": 5.96,
+"score": -0.01
+},
+{
+"word": "లెక్క",
+"start": 6.0,
+"end": 6.2,
+"score": -0.02
+},
+{
+"word": "చెప్పింది",
+"start": 6.22,
+"end": 6.62,
+"score": -0.01
+},
+{
+"word": "Telugu",
+"start": 6.7,
+"end": 6.96,
+"score": -0.01
+},
+{
+"word": "producer",
+"start": 6.98,
+"end": 7.44,
+"score": -0.95
+},
+{
+"word": "Bunny",
+"start": 7.5,
+"end": 7.72,
+"score": -1.34
+},
+{
+"word": "Vas.",
+"start": 7.8,
+"end": 8.04,
+"score": -0.37
+},
+{
+"word": "మిగతా",
+"start": 8.46,
+"end": 8.78,
+"score": -0.15
+},
+{
+"word": "seventy",
+"start": 8.84,
+"end": 9.14,
+"score": -2.12
+},
+{
+"word": "two",
+"start": 9.18,
+"end": 9.32,
+"score": -2.26
+},
+{
+"word": "rupees",
+"start": 9.34,
+"end": 9.72,
+"score": -0.76
+},
+{
+"word": "theatre",
+"start": 9.88,
+"end": 10.22,
+"score": -1.26
+},
+{
+"word": "కి,",
+"start": 10.36,
+"end": 10.44,
+"score": -0.02
+},
+{
+"word": "tax",
+"start": 10.84,
+"end": 11.08,
+"score": -0.99
+},
+{
+"word": "కి,",
+"start": 11.26,
+"end": 11.34,
+"score": -0.01
+},
+{
+"word": "distribution",
+"start": 11.78,
+"end": 12.22,
+"score": -1.33
+},
+{
+"word": "ఖర్చులకి",
+"start": 12.26,
+"end": 12.66,
+"score": -0.14
+},
+{
+"word": "వెళ్తాయి.",
+"start": 12.7,
+"end": 13.04,
+"score": -0.91
+},
+{
+"word": "ఇప్పుడు",
+"start": 13.48,
+"end": 13.7,
+"score": -0.04
+},
+{
+"word": "అసలు",
+"start": 13.78,
+"end": 14.04,
+"score": -0.15
+},
+{
+"word": "point",
+"start": 14.06,
+"end": 14.32,
+"score": -2.05
+},
+{
+"word": "కి",
+"start": 14.34,
+"end": 14.38,
+"score": -6.0
+},
+{
+"word": "వద్దాం.",
+"start": 14.4,
+"end": 14.64,
+"score": -1.65
+},
+{
+"word": "Movie",
+"start": 14.98,
+"end": 15.28,
+"score": -1.13
+},
+{
+"word": "release",
+"start": 15.32,
+"end": 15.62,
+"score": -1.55
+},
+{
+"word": "అవ్వగానే,",
+"start": 15.66,
+"end": 16.16,
+"score": -0.09
+},
+{
+"word": "hundred",
+"start": 16.54,
+"end": 16.88,
+"score": -1.52
+},
+{
+"word": "crores",
+"start": 16.98,
+"end": 17.26,
+"score": -1.22
+},
+{
+"word": "collection",
+"start": 17.32,
+"end": 17.74,
+"score": -2.36
+},
+{
+"word": "అని",
+"start": 17.86,
+"end": 17.98,
+"score": -0.0
+},
+{
+"word": "posters",
+"start": 18.02,
+"end": 18.4,
+"score": -0.78
+},
+{
+"word": "వేస్తారు",
+"start": 18.44,
+"end": 18.78,
+"score": -0.32
+},
+{
+"word": "కదా.",
+"start": 18.8,
+"end": 19.02,
+"score": -0.67
+},
+{
+"word": "అది",
+"start": 19.38,
+"end": 19.52,
+"score": -0.04
+},
+{
+"word": "జనాలు",
+"start": 19.6,
+"end": 19.98,
+"score": -0.04
+},
+{
+"word": "tickets",
+"start": 20.06,
+"end": 20.4,
+"score": -1.18
+},
+{
+"word": "కి",
+"start": 20.44,
+"end": 20.5,
+"score": -0.01
+},
+{
+"word": "pay",
+"start": 20.54,
+"end": 20.66,
+"score": -1.2
+},
+{
+"word": "చేసిన",
+"start": 20.72,
+"end": 21.02,
+"score": -0.06
+},
+{
+"word": "మొత్తం",
+"start": 21.14,
+"end": 21.54,
+"score": -0.03
+},
+{
+"word": "money.",
+"start": 21.6,
+"end": 22.12,
+"score": -0.88
+},
+{
+"word": "ఇదే",
+"start": 22.14,
+"end": 22.36,
+"score": -0.02
+},
+{
+"word": "లెక్క",
+"start": 22.4,
+"end": 22.62,
+"score": -0.02
+},
+{
+"word": "వేస్తే,",
+"start": 22.66,
+"end": 23.06,
+"score": -0.01
+},
+{
+"word": "అందులో",
+"start": 23.44,
+"end": 23.74,
+"score": -0.02
+},
+{
+"word": "producer",
+"start": 23.76,
+"end": 24.22,
+"score": -1.1
+},
+{
+"word": "కి",
+"start": 24.24,
+"end": 24.28,
+"score": -5.58
+},
+{
+"word": "వచ్చేది",
+"start": 24.3,
+"end": 24.66,
+"score": -0.63
+},
+{
+"word": "దాదాపు",
+"start": 24.72,
+"end": 25.14,
+"score": -0.02
+},
+{
+"word": "twenty",
+"start": 25.18,
+"end": 25.68,
+"score": -1.44
+},
+{
+"word": "eight",
+"start": 25.7,
+"end": 25.88,
+"score": -4.22
+},
+{
+"word": "crores.",
+"start": 25.9,
+"end": 26.22,
+"score": -0.91
+},
+{
+"word": "ఆ",
+"start": 26.66,
+"end": 26.74,
+"score": -0.11
+},
+{
+"word": "movie",
+"start": 26.78,
+"end": 27.06,
+"score": -0.98
+},
+{
+"word": "తీయడానికి",
+"start": 27.08,
+"end": 27.5,
+"score": -0.06
+},
+{
+"word": "fifty",
+"start": 27.56,
+"end": 27.86,
+"score": -1.71
+},
+{
+"word": "crores",
+"start": 27.9,
+"end": 28.14,
+"score": -1.67
+},
+{
+"word": "ఖర్చు",
+"start": 28.2,
+"end": 28.4,
+"score": -1.47
+},
+{
+"word": "అయ్యింది",
+"start": 28.44,
+"end": 28.66,
+"score": -1.24
+},
+{
+"word": "అనుకోండి,",
+"start": 28.68,
+"end": 29.14,
+"score": -0.08
+},
+{
+"word": "hundred",
+"start": 29.6,
+"end": 29.98,
+"score": -2.02
+},
+{
+"word": "crores",
+"start": 30.02,
+"end": 30.26,
+"score": -1.31
+},
+{
+"word": "poster",
+"start": 30.32,
+"end": 30.68,
+"score": -0.79
+},
+{
+"word": "పడినా,",
+"start": 30.72,
+"end": 31.08,
+"score": -0.26
+},
+{
+"word": "theatres",
+"start": 31.48,
+"end": 31.96,
+"score": -0.8
+},
+{
+"word": "వరకు",
+"start": 32.02,
+"end": 32.26,
+"score": -0.04
+},
+{
+"word": "producer",
+"start": 32.3,
+"end": 32.72,
+"score": -1.19
+},
+{
+"word": "ఇంకా",
+"start": 32.76,
+"end": 33.04,
+"score": -0.03
+},
+{
+"word": "loss",
+"start": 33.08,
+"end": 33.28,
+"score": -1.24
+},
+{
+"word": "లోనే",
+"start": 33.36,
+"end": 33.56,
+"score": -0.13
+},
+{
+"word": "ఉన్నాడు.",
+"start": 33.58,
+"end": 33.9,
+"score": -0.05
+},
+{
+"word": "అందుకే",
+"start": 34.24,
+"end": 34.62,
+"score": -0.01
+},
+{
+"word": "OTT,",
+"start": 34.84,
+"end": 34.94,
+"score": -0.15
+},
+{
+"word": "TV",
+"start": 35.22,
+"end": 35.42,
+"score": -0.56
+},
+{
+"word": "rights",
+"start": 35.54,
+"end": 35.76,
+"score": -2.69
+},
+{
+"word": "producers",
+"start": 35.8,
+"end": 36.28,
+"score": -0.99
+},
+{
+"word": "కి",
+"start": 36.32,
+"end": 36.38,
+"score": -0.01
+},
+{
+"word": "అంత",
+"start": 36.5,
+"end": 36.76,
+"score": -0.0
+},
+{
+"word": "important.",
+"start": 36.82,
+"end": 37.28,
+"score": -0.71
+},
+{
+"word": "So",
+"start": 37.66,
+"end": 37.74,
+"score": -0.03
+},
+{
+"word": "next",
+"start": 37.84,
+"end": 38.1,
+"score": -0.91
+},
+{
+"word": "time",
+"start": 38.12,
+"end": 38.32,
+"score": -1.16
+},
+{
+"word": "hundred",
+"start": 38.34,
+"end": 38.64,
+"score": -1.82
+},
+{
+"word": "crores",
+"start": 38.68,
+"end": 38.9,
+"score": -1.47
+},
+{
+"word": "poster",
+"start": 38.96,
+"end": 39.28,
+"score": -0.94
+},
+{
+"word": "చూస్తే,",
+"start": 39.32,
+"end": 39.7,
+"score": -0.03
+},
+{
+"word": "అది",
+"start": 40.02,
+"end": 40.16,
+"score": -0.04
+},
+{
+"word": "profit",
+"start": 40.2,
+"end": 40.52,
+"score": -1.04
+},
+{
+"word": "అనుకోకండి.",
+"start": 40.6,
+"end": 41.08,
+"score": -0.03
+},
+{
+"word": "Collections",
+"start": 41.4,
+"end": 41.86,
+"score": -2.5
+},
+{
+"word": "గురించి",
+"start": 41.9,
+"end": 42.2,
+"score": -0.0
+},
+{
+"word": "ఎప్పుడూ",
+"start": 42.34,
+"end": 42.72,
+"score": -0.3
+},
+{
+"word": "గొడవపడే",
+"start": 42.74,
+"end": 43.2,
+"score": -0.43
+},
+{
+"word": "మీ",
+"start": 43.22,
+"end": 43.34,
+"score": -0.06
+},
+{
+"word": "friend",
+"start": 43.36,
+"end": 43.6,
+"score": -2.42
+},
+{
+"word": "కి",
+"start": 43.68,
+"end": 43.76,
+"score": -0.01
+},
+{
+"word": "ఈ",
+"start": 44.02,
+"end": 44.1,
+"score": -0.01
+},
+{
+"word": "video",
+"start": 44.12,
+"end": 44.36,
+"score": -1.5
+},
+{
+"word": "share",
+"start": 44.44,
+"end": 44.58,
+"score": -2.13
+},
+{
+"word": "చేయండి.",
+"start": 44.66,
+"end": 45.02,
+"score": -0.14
+},
+{
+"word": "Cinema",
+"start": 45.48,
+"end": 45.74,
+"score": -0.77
+},
+{
+"word": "వెనక",
+"start": 45.82,
+"end": 46.08,
+"score": -0.06
+},
+{
+"word": "అసలు",
+"start": 46.18,
+"end": 46.46,
+"score": -0.02
+},
+{
+"word": "లెక్కలు",
+"start": 46.5,
+"end": 46.78,
+"score": -0.21
+},
+{
+"word": "తెలియాలంటే",
+"start": 46.82,
+"end": 47.42,
+"score": -0.02
+},
+{
+"word": "follow",
+"start": 47.46,
+"end": 47.78,
+"score": -1.99
+},
+{
+"word": "అవ్వండి.",
+"start": 47.8,
+"end": 48.32,
+"score": -0.28
+}
+]

@@ -1,0 +1,34 @@
+- logo-srh.png: File:Sunrisers Hyderabad Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Sunrisers_Hyderabad_Logo.svg
+- logo-csk.png: File:Chennai Super Kings Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Chennai_Super_Kings_Logo.svg
+- logo-rcb.png: File:Royal Challengers Bengaluru Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Royal_Challengers_Bengaluru_Logo.svg
+- logo-mi.png: File:Mumbai Indians Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Mumbai_Indians_Logo.svg
+- logo-kkr.png: File:Kolkata Knight Riders Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Kolkata_Knight_Riders_Logo.svg
+- logo-dc.png: File:Delhi Capitals.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Delhi_Capitals.svg
+- logo-pbks.png: File:Punjab Kings Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Punjab_Kings_Logo.svg
+- logo-rr.png: File:This is the logo for Rajasthan Royals, a cricket team playing in the Indian Premier League (IPL).svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:This_is_the_logo_for_Rajasthan_Royals,_a_cricket_team_playing_in_the_Indian_Premier_League_(IPL).svg
+- logo-gt.png: File:Gujarat Titans Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Gujarat_Titans_Logo.svg
+- logo-lsg.png: File:Lucknow Super Giants Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Lucknow_Super_Giants_Logo.svg
+- logo-bcci.png: File:Board of Control for Cricket in India Logo (2024).svg (en) | Public domain | Board of Control for Cricket in India | https://commons.wikimedia.org/wiki/File:Board_of_Control_for_Cricket_in_India_Logo_(2024).svg
+- logo-ipl.png: File:Indian Premier League Official Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Indian_Premier_League_Official_Logo.svg
+- logo-tata.png: File:TATA logo.png (en) | Public domain | Aestheticlove.fx | https://commons.wikimedia.org/wiki/File:TATA_logo.png
+- logo-dream11.png: File:Dream11 Logo.svg (en) | Public domain | Dream11 | https://commons.wikimedia.org/wiki/File:Dream11_Logo.svg
+- logo-jiostar.png: File:JioStar 2025.svg (en) | Public domain | JioStar | https://commons.wikimedia.org/wiki/File:JioStar_2025.svg
+- logo-jiohotstar.png: File:JioHotstar 2025.png (en) | Public domain | Disney Star, Viacom18 | https://commons.wikimedia.org/wiki/File:JioHotstar_2025.png
+- logo-sec.png: File:Sunrisers_Eastern_Cape_Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:Sunrisers_Eastern_Cape_Logo.svg
+- logo-mict.png: File:MI_Cape_Town_–_Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:MI_Cape_Town_%E2%80%93_Logo.svg
+- logo-miny.png: File:MI_New_York_logo.png (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:MI_New_York_logo.png
+- logo-mie.png: File:MI_Emirates_–_Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:MI_Emirates_%E2%80%93_Logo.svg
+- logo-sa20.png: File:SA20Logo.png (en) | Public domain | RumierK | https://commons.wikimedia.org/wiki/File:SA20Logo.png
+- logo-mlc.png: File:Major League Cricket logo.svg (en) | Public domain | This SVG file was written by Vkwiki100. The logo was originally designed by Majo | https://commons.wikimedia.org/wiki/File:Major_League_Cricket_logo.svg
+- logo-hundred.png: File:The Hundred (cricket) logo.svg (en) | PD | England and Wales Cricket Board | https://en.wikipedia.org/wiki/File:The_Hundred_(cricket)_logo.svg
+- photo-green.jpg: File:20251224 Cameron Green 02.jpg (commons) | CC0 | DustyNail | https://commons.wikimedia.org/wiki/File:20251224_Cameron_Green_02.jpg
+- photo-green-bowl.jpg: File:Cameron Green bowling at Perth Stadium, First Test Australia versus West Indies, 2 December 2022 01.jpg (commons) | CC BY-SA 4.0 | Calistemon | https://commons.wikimedia.org/wiki/File:Cameron_Green_bowling_at_Perth_Stadium,_First_Test_Australia_versus_West_Indies,_2_December_2022_01.jpg
+- photo-chepauk.jpg: File:M. A. Chidambaram Stadium or Chepauk stadium in Chennai 02.jpg (commons) | CC BY-SA 4.0 | Pinakpani | https://commons.wikimedia.org/wiki/File:M._A._Chidambaram_Stadium_or_Chepauk_stadium_in_Chennai_02.jpg
+- photo-chepauk-2.jpg: File:M. A. Chidambaram Stadium or Chepauk stadium in Chennai 06.jpg (commons) | CC BY-SA 4.0 | Pinakpani | https://commons.wikimedia.org/wiki/File:M._A._Chidambaram_Stadium_or_Chepauk_stadium_in_Chennai_06.jpg
+- photo-uppal.jpg: File:Rajiv Gandhi International Stadium, Uppal.jpg (commons) | CC BY-SA 4.0 | iMahesh | https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_International_Stadium,_Uppal.jpg
+- photo-uppal-2.jpg: File:Rajiv Gandhi Cricket Stadium in Uppal.jpg (commons) | CC BY-SA 4.0 | iMahesh | https://commons.wikimedia.org/wiki/File:Rajiv_Gandhi_Cricket_Stadium_in_Uppal.jpg
+- photo-uppal-seats.jpg: File:Seating in Rajiv Gandhi International stadium.jpg (commons) | CC BY-SA 4.0 | iMahesh | https://commons.wikimedia.org/wiki/File:Seating_in_Rajiv_Gandhi_International_stadium.jpg
+- photo-chinnaswamy.jpg: File:Chinnaswamy Stadium during India vs New Zealand Test Match,October 2024 2.jpg (commons) | CC0 | Raghavan2010 | https://commons.wikimedia.org/wiki/File:Chinnaswamy_Stadium_during_India_vs_New_Zealand_Test_Match,October_2024_2.jpg
+- photo-chinnaswamy-2.jpg: File:M. Chinnaswamy Stadium (8697937415).jpg (commons) | CC BY-SA 2.0 | Ashwin Kumar from Bangalore, India | https://commons.wikimedia.org/wiki/File:M._Chinnaswamy_Stadium_(8697937415).jpg
+- logo-my11circle.png: File:My 11 circle logo.png (en) | Public domain | Games 24×7 | https://commons.wikimedia.org/wiki/File:My_11_circle_logo.png
+- logo-suntv.png: File:Sun TV Logo 2026.png (commons) | Public domain | Sun TV Network | https://commons.wikimedia.org/wiki/File:Sun_TV_Logo_2026.png

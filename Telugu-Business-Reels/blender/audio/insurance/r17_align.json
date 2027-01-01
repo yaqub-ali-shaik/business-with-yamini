@@ -1,0 +1,682 @@
+[
+{
+"word": "Loan",
+"start": 0.2,
+"end": 0.4
+},
+{
+"word": "కావాలంటే,",
+"start": 0.46,
+"end": 1.14
+},
+{
+"word": "bank",
+"start": 1.58,
+"end": 1.84
+},
+{
+"word": "వాళ్ళు",
+"start": 1.86,
+"end": 2.1
+},
+{
+"word": "చెప్పిన",
+"start": 2.12,
+"end": 2.4
+},
+{
+"word": "insurance",
+"start": 2.46,
+"end": 2.88
+},
+{
+"word": "తీసుకోవాల్సిందేనా?",
+"start": 2.92,
+"end": 3.84
+},
+{
+"word": "అవసరం",
+"start": 4.14,
+"end": 4.5
+},
+{
+"word": "లేదు.",
+"start": 4.54,
+"end": 4.74
+},
+{
+"word": "చాలామందికి",
+"start": 5.1,
+"end": 5.76
+},
+{
+"word": "loan",
+"start": 5.82,
+"end": 6.02
+},
+{
+"word": "ఇచ్చేటప్పుడు,",
+"start": 6.04,
+"end": 6.64
+},
+{
+"word": "insurance",
+"start": 7.0,
+"end": 7.54
+},
+{
+"word": "ని",
+"start": 7.56,
+"end": 7.62
+},
+{
+"word": "కూడా",
+"start": 7.64,
+"end": 7.86
+},
+{
+"word": "ఆ",
+"start": 7.98,
+"end": 8.08
+},
+{
+"word": "loan",
+"start": 8.16,
+"end": 8.34
+},
+{
+"word": "లోనే",
+"start": 8.4,
+"end": 8.6
+},
+{
+"word": "కలిపేస్తారు.",
+"start": 8.62,
+"end": 9.22
+},
+{
+"word": "Fifteen",
+"start": 9.56,
+"end": 9.9
+},
+{
+"word": "thousand",
+"start": 9.96,
+"end": 10.3
+},
+{
+"word": "rupees",
+"start": 10.32,
+"end": 10.58
+},
+{
+"word": "insurance",
+"start": 10.62,
+"end": 11.18
+},
+{
+"word": "ని,",
+"start": 11.22,
+"end": 11.3
+},
+{
+"word": "fourteen",
+"start": 11.8,
+"end": 12.18
+},
+{
+"word": "percent",
+"start": 12.26,
+"end": 12.62
+},
+{
+"word": "interest",
+"start": 12.68,
+"end": 13.04
+},
+{
+"word": "ఉన్న",
+"start": 13.1,
+"end": 13.26
+},
+{
+"word": "five",
+"start": 13.36,
+"end": 13.72
+},
+{
+"word": "years",
+"start": 13.76,
+"end": 13.9
+},
+{
+"word": "loan",
+"start": 14.0,
+"end": 14.16
+},
+{
+"word": "లో",
+"start": 14.22,
+"end": 14.32
+},
+{
+"word": "కలిపితే,",
+"start": 14.36,
+"end": 14.82
+},
+{
+"word": "మీరు",
+"start": 15.16,
+"end": 15.36
+},
+{
+"word": "pay",
+"start": 15.44,
+"end": 15.6
+},
+{
+"word": "చేసేది",
+"start": 15.68,
+"end": 16.16
+},
+{
+"word": "fifteen",
+"start": 16.22,
+"end": 16.58
+},
+{
+"word": "thousand",
+"start": 16.62,
+"end": 16.96
+},
+{
+"word": "కాదు,",
+"start": 16.98,
+"end": 17.22
+},
+{
+"word": "దాదాపు",
+"start": 17.56,
+"end": 18.02
+},
+{
+"word": "twenty",
+"start": 18.1,
+"end": 18.5
+},
+{
+"word": "one",
+"start": 18.58,
+"end": 18.7
+},
+{
+"word": "thousand.",
+"start": 18.72,
+"end": 19.14
+},
+{
+"word": "ఎందుకంటే",
+"start": 19.44,
+"end": 19.96
+},
+{
+"word": "ఆ",
+"start": 20.16,
+"end": 20.26
+},
+{
+"word": "insurance",
+"start": 20.32,
+"end": 20.82
+},
+{
+"word": "మీద",
+"start": 20.84,
+"end": 21.0
+},
+{
+"word": "కూడా",
+"start": 21.02,
+"end": 21.22
+},
+{
+"word": "మీరు",
+"start": 21.24,
+"end": 21.38
+},
+{
+"word": "interest",
+"start": 21.42,
+"end": 21.7
+},
+{
+"word": "pay",
+"start": 21.76,
+"end": 21.86
+},
+{
+"word": "చేస్తారు.",
+"start": 21.92,
+"end": 22.38
+},
+{
+"word": "But",
+"start": 22.88,
+"end": 23.0
+},
+{
+"word": "January",
+"start": 23.06,
+"end": 23.46
+},
+{
+"word": "first",
+"start": 23.56,
+"end": 23.84
+},
+{
+"word": "నుంచి",
+"start": 23.94,
+"end": 24.2
+},
+{
+"word": "RBI",
+"start": 24.56,
+"end": 24.72
+},
+{
+"word": "కొత్త",
+"start": 24.94,
+"end": 25.2
+},
+{
+"word": "rules",
+"start": 25.24,
+"end": 25.46
+},
+{
+"word": "వస్తున్నాయి.",
+"start": 25.5,
+"end": 25.94
+},
+{
+"word": "మా",
+"start": 26.3,
+"end": 26.42
+},
+{
+"word": "insurance",
+"start": 26.46,
+"end": 26.92
+},
+{
+"word": "తీసుకుంటేనే",
+"start": 26.96,
+"end": 27.64
+},
+{
+"word": "loan",
+"start": 27.7,
+"end": 27.88
+},
+{
+"word": "ఇస్తాం",
+"start": 27.92,
+"end": 28.24
+},
+{
+"word": "అని",
+"start": 28.26,
+"end": 28.4
+},
+{
+"word": "bank",
+"start": 28.48,
+"end": 28.72
+},
+{
+"word": "force",
+"start": 28.78,
+"end": 29.04
+},
+{
+"word": "చేయకూడదు.",
+"start": 29.06,
+"end": 29.54
+},
+{
+"word": "Loan",
+"start": 30.0,
+"end": 30.24
+},
+{
+"word": "కి",
+"start": 30.3,
+"end": 30.38
+},
+{
+"word": "నిజంగా",
+"start": 30.46,
+"end": 30.88
+},
+{
+"word": "insurance",
+"start": 30.92,
+"end": 31.38
+},
+{
+"word": "అవసరం",
+"start": 31.42,
+"end": 31.74
+},
+{
+"word": "అయినా,",
+"start": 31.78,
+"end": 32.06
+},
+{
+"word": "ఏ",
+"start": 32.46,
+"end": 32.54
+},
+{
+"word": "company",
+"start": 32.6,
+"end": 32.9
+},
+{
+"word": "దగ్గర",
+"start": 32.96,
+"end": 33.2
+},
+{
+"word": "తీసుకోవాలో",
+"start": 33.24,
+"end": 33.86
+},
+{
+"word": "అది",
+"start": 33.88,
+"end": 34.0
+},
+{
+"word": "మీ",
+"start": 34.02,
+"end": 34.16
+},
+{
+"word": "ఇష్టం.",
+"start": 34.2,
+"end": 34.52
+},
+{
+"word": "And",
+"start": 34.88,
+"end": 35.02
+},
+{
+"word": "మీ",
+"start": 35.06,
+"end": 35.2
+},
+{
+"word": "permission",
+"start": 35.26,
+"end": 35.7
+},
+{
+"word": "లేకుండా",
+"start": 35.74,
+"end": 36.2
+},
+{
+"word": "ఆ",
+"start": 36.34,
+"end": 36.42
+},
+{
+"word": "money",
+"start": 36.46,
+"end": 36.7
+},
+{
+"word": "ని",
+"start": 36.78,
+"end": 36.82
+},
+{
+"word": "loan",
+"start": 36.92,
+"end": 37.12
+},
+{
+"word": "లో",
+"start": 37.18,
+"end": 37.26
+},
+{
+"word": "కలిపారని",
+"start": 37.3,
+"end": 37.76
+},
+{
+"word": "తెలిస్తే,",
+"start": 37.78,
+"end": 38.24
+},
+{
+"word": "bank",
+"start": 38.72,
+"end": 39.02
+},
+{
+"word": "full",
+"start": 39.1,
+"end": 39.28
+},
+{
+"word": "refund",
+"start": 39.36,
+"end": 39.64
+},
+{
+"word": "ఇవ్వాలి.",
+"start": 39.68,
+"end": 40.0
+},
+{
+"word": "So",
+"start": 40.32,
+"end": 40.4
+},
+{
+"word": "next",
+"start": 40.48,
+"end": 40.72
+},
+{
+"word": "time",
+"start": 40.76,
+"end": 40.98
+},
+{
+"word": "loan",
+"start": 41.08,
+"end": 41.3
+},
+{
+"word": "paper",
+"start": 41.36,
+"end": 41.62
+},
+{
+"word": "మీద",
+"start": 41.66,
+"end": 41.82
+},
+{
+"word": "sign",
+"start": 41.88,
+"end": 42.12
+},
+{
+"word": "చేసే",
+"start": 42.16,
+"end": 42.44
+},
+{
+"word": "ముందు,",
+"start": 42.5,
+"end": 42.74
+},
+{
+"word": "insurance,",
+"start": 43.22,
+"end": 44.02
+},
+{
+"word": "premium",
+"start": 44.04,
+"end": 44.52
+},
+{
+"word": "అనే",
+"start": 44.68,
+"end": 44.86
+},
+{
+"word": "words",
+"start": 44.88,
+"end": 45.16
+},
+{
+"word": "ఉన్నాయేమో",
+"start": 45.18,
+"end": 45.6
+},
+{
+"word": "చూడండి.",
+"start": 45.62,
+"end": 46.04
+},
+{
+"word": "మీకు",
+"start": 46.68,
+"end": 46.86
+},
+{
+"word": "వద్దు",
+"start": 46.94,
+"end": 47.24
+},
+{
+"word": "అంటే,",
+"start": 47.34,
+"end": 47.68
+},
+{
+"word": "sign",
+"start": 48.2,
+"end": 48.48
+},
+{
+"word": "చేయకముందే",
+"start": 48.56,
+"end": 49.14
+},
+{
+"word": "తీసేయమని",
+"start": 49.16,
+"end": 49.64
+},
+{
+"word": "అడగండి.",
+"start": 49.68,
+"end": 50.1
+},
+{
+"word": "Loan",
+"start": 50.76,
+"end": 50.96
+},
+{
+"word": "తీసుకోబోతున్న",
+"start": 51.0,
+"end": 51.7
+},
+{
+"word": "మీ",
+"start": 51.74,
+"end": 51.84
+},
+{
+"word": "friend",
+"start": 51.88,
+"end": 52.12
+},
+{
+"word": "కి",
+"start": 52.22,
+"end": 52.3
+},
+{
+"word": "ఈ",
+"start": 52.5,
+"end": 52.58
+},
+{
+"word": "video",
+"start": 52.62,
+"end": 52.88
+},
+{
+"word": "share",
+"start": 52.98,
+"end": 53.12
+},
+{
+"word": "చేయండి.",
+"start": 53.26,
+"end": 53.62
+},
+{
+"word": "Bank",
+"start": 54.04,
+"end": 54.32
+},
+{
+"word": "వాళ్ళు",
+"start": 54.36,
+"end": 54.6
+},
+{
+"word": "చెప్పని",
+"start": 54.62,
+"end": 54.96
+},
+{
+"word": "ఇలాంటి",
+"start": 55.06,
+"end": 55.42
+},
+{
+"word": "విషయాల",
+"start": 55.44,
+"end": 55.8
+},
+{
+"word": "కోసం",
+"start": 55.84,
+"end": 56.1
+},
+{
+"word": "follow",
+"start": 56.14,
+"end": 56.46
+},
+{
+"word": "అవ్వండి.",
+"start": 56.48,
+"end": 57.04
+}
+]

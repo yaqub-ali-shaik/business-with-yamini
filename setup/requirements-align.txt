@@ -1,0 +1,5 @@
+torch==2.15.0
+numpy==2.5.5
+torchcodec==1.0.0
+transformers==5.27.1
+ctc-forced-aligner @ git+https://github.com/MahmoudAshraf97/ctc-forced-aligner.git@37bce4777bb17cba925e4d780a46c52aeb84f467

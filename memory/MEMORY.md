@@ -1,0 +1,20 @@
+- [Telugu business reels + careers channel](project-telugu-business-reels.md) — locked 2026-12-15: Yamini = business curiosity page, Ali = faceless careers/jobs channel; Claude makes all content
+- [Script fact rule](feedback-script-fact-rule.md) — widely-known, non-sensitive claims can go in scripts without a hard source; numbers stay sourced
+- [Native Telugu scripts](feedback-native-telugu-scripts.md) — one straight question + answer, then plain story; NEVER అనమాట; check line logic ("companies" not "ఒక company")
+- [YT no padding](feedback-yt-documentary-no-padding.md) — topic must carry the length; never stretch a thin story
+- [YT how-it-earns format + Ali's voice](feedback-yt-how-it-earns-format.md) — 3-4 curiosity questions first, known brands, Ali's flowing spoken style
+- [Thumbnail style](feedback-thumbnail-style.md) — reaction-led, 1-3 words, one object, dark rich bg; no strips/cards/pale colours
+- [Numbers on screen + Yamini voice](feedback-yt-numbers-on-screen.md) — Business with Yamini long videos AND reels: every number as premium 3D motion graphics; voice = "yamini original"
+- [Real logos + photos](feedback-yt-real-logos-photos.md) — Business with Yamini long videos AND reels: every named player/team/place/event gets its real photo or logo, unasked
+- [Yamini weekly schedule](project-yamini-weekly-schedule.md) — 2026-12-19: Yamini runs Business with Yamini + Careers with Ali alone; targets and batch week
+- [Yamini: separate topics](feedback-yamini-separate-topics.md) — 2026-12-21: long video + 4 reels = 5 different topics; useful, simple for everyone, unique
+- [Math = motion graphics](feedback-math-motion-graphics.md) — 2026-12-21: real varied scenes every line + math motion graphics ONLY on math lines, over the scene; v1 (man+phone) and v2 (all numbers) both rejected
+- [Unique, not common AI scripts](feedback-unique-not-ai-common.md) — 2026-12-23: others post the same AI scripts; use real-life Telugu number + action today + real proof
+- [Yamini reels = 3D, not B-roll](feedback-yamini-reels-3d-not-broll.md) — 2026-12-23: build like Rapido/IPL (Blender 3D + gold numbers); stock-clip reel 17 rejected
+- [Cartesia: ask first](feedback-cartesia-ask-first.md) — 2026-12-26: tell Ali before any Cartesia use (paid credits); no "!"/Excited, no ALL-CAPS words in voice scripts
+- [Yamini reach, Dec 2026](project-yamini-reach-dec-2026.md) — 2026-12-27: IPL/Rapido reels lead, money-advice reels flat; pick famous name + money surprise
+- [Yamini topic selection](feedback-yamini-topic-selection.md) — 2026-12-27: ALWAYS pick by reach data: famous name + shocking money number; topics first, Ali selects
+- [Latest info only](feedback-latest-info-only.md) — 2026-12-27: search latest news on every name/brand/rule BEFORE writing a script; never outdated facts
+- [Reels under 1 minute](feedback-reel-under-one-minute.md) — 2026-12-27: short and sweet, strongest point first; "complete" does not mean longer
+- [Yamini captions folder](feedback-yamini-captions-folder.md) — 2026-12-28: captions ≤100 characters, always saved in Business with Yamini/Captions/
+- [Yamini 3D quality](feedback-yamini-3d-quality.md) — 2026-12-29: cinematic "10 words" look is a GLOBAL rule; vary moods, not always night; quick + very good

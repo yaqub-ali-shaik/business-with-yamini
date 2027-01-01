@@ -1,0 +1,14 @@
+- logo-upi.png: File:UPI-Logo-vector.svg (commons) | Public domain | National Payments Corporation of India | https://commons.wikimedia.org/wiki/File:UPI-Logo-vector.svg
+- logo-yesbank.png: File:Yes Bank Logo-01.png (commons) | Public domain | YES BANK | https://commons.wikimedia.org/wiki/File:Yes_Bank_Logo-01.png
+- logo-flipkart.png: File:Flipkart logo (2026).svg (commons) | Public domain | Flipkart | https://commons.wikimedia.org/wiki/File:Flipkart_logo_(2026).svg
+- logo-phonepe.png: File:PhonePe Logo.svg (commons) | Public domain | PhonePe | https://commons.wikimedia.org/wiki/File:PhonePe_Logo.svg
+- logo-npci.png: File:National Payments Corporation of India Logo.svg (en) | Fair use | ? | https://en.wikipedia.org/wiki/File:National_Payments_Corporation_of_India_Logo.svg
+- logo-paytm.png: File:Paytm Logo (standalone).svg (en) | Public domain | Paytm | https://commons.wikimedia.org/wiki/File:Paytm_Logo_(standalone).svg
+- logo-gpay.png: File:Google Pay Logo.svg (en) | Public domain | Google | https://commons.wikimedia.org/wiki/File:Google_Pay_Logo.svg
+- logo-walmart.png: File:Walmart spark (2025).svg (en) | Public domain | Walmart | https://commons.wikimedia.org/wiki/File:Walmart_spark_(2025).svg
+- logo-rbi.png: File:Emblem of India.svg (en) | Public domain | Government of India | https://commons.wikimedia.org/wiki/File:Emblem_of_India.svg
+- photo-rbi.jpg: File:Tower and building of Reserve Bank of India, Mumbai 04.jpg (commons) | CC BY-SA 4.0 | Pinakpani | https://commons.wikimedia.org/wiki/File:Tower_and_building_of_Reserve_Bank_of_India,_Mumbai_04.jpg
+- photo-walmart.jpg: File:Walmart Supercenter - 488 - Quincy, FL.jpg (commons) | CC0 | FLGALine1999 | https://commons.wikimedia.org/wiki/File:Walmart_Supercenter_-_488_-_Quincy,_FL.jpg
+- photo-walmart-hq.jpg: File:WalmartHQBentonvilleAR.jpg (commons) | CC BY 2.0 | I ♥ Food from United States | https://commons.wikimedia.org/wiki/File:WalmartHQBentonvilleAR.jpg
+- photo-flipkart.jpg: File:Flipkart Foundation, Embassy TechVillage, Bengaluru (2026) 12.jpg (commons) | CC BY-SA 4.0 | Gpkp | https://commons.wikimedia.org/wiki/File:Flipkart_Foundation,_Embassy_TechVillage,_Bengaluru_(2026)_12.jpg
+- photo-rbi-tower.jpg: File:Tower and building of Reserve Bank of India, Mumbai (commons) | CC BY-SA 4.0 | Pinakpani

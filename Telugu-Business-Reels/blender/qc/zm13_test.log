@@ -1,0 +1,73 @@
+02:36.991  render           | Saved: '/Users/shaikyaqubali/Desktop/Ali's Universe___of$$$/Telugu-Business-Reels/blender/out/zm13_test/f0991.png'
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+HERO {'x': -1.0922542369436261, 'w': 6.63088926623314, 'side': 1, 'yf': 7.199999999999999} menu <Vector (-0.5423, 10.2800, 2.2000)> keeper (-2.2249765535019113, 8.32, 0.3)
+[WARN ] material.mhmaterial ....................: Patching input material line to cater for non-normalized key ('bumpTexture', 'bumpmapTexture')
+[WARN ] material.mhmaterial ....................: Patching input material line to cater for non-normalized key ('bumpTexture', 'bumpmapTexture')
+[WARN ] material.mhmaterial ....................: Patching input material line to cater for non-normalized key ('bumpTexture', 'bumpmapTexture')
+[WARN ] material.mhmaterial ....................: Patching input material line to cater for non-normalized key ('bumpTexture', 'bumpmapTexture')
+[WARN ] material.mhmaterial ....................: Patching input material line to cater for non-normalized key ('bumpTexture', 'bumpmapTexture')
+[WARN ] material.mhmaterial ....................: Patching input material line to cater for non-normalized key ('bumpTexture', 'bumpmapTexture')
+baked 1639 frames in 123.3 s; build total 147.9 s
+glare skipped 'CompositorNodeGlare' object has no attribute 'glare_type'
+Info: Saved as "reel_zm13.blend"
+RENDERED 1 frames in 6.1 s
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+OBJ import of 'base.obj' took 20.40 ms
+OBJ import of 'high-poly.obj' took 2.44 ms
+OBJ import of 'eyelashes01.obj' took 1.39 ms
+OBJ import of 'eyebrow011.obj' took 0.97 ms
+OBJ import of 'tongue01.obj' took 1.34 ms
+OBJ import of 'teeth_base.obj' took 3.74 ms
+OBJ import of 'long01_black.obj' took 3.12 ms
+OBJ import of 'female_casualsuit02.obj' took 3.39 ms
+OBJ import of 'shoes02.obj' took 2.11 ms
+OBJ import of 'base.obj' took 16.26 ms
+OBJ import of 'high-poly.obj' took 1.98 ms
+OBJ import of 'eyelashes01.obj' took 0.91 ms
+OBJ import of 'eyebrow009.obj' took 0.85 ms
+OBJ import of 'tongue01.obj' took 0.93 ms
+OBJ import of 'teeth_base.obj' took 3.73 ms
+OBJ import of 'short02_black.obj' took 2.69 ms
+OBJ import of 'male_casualsuit06.obj' took 4.31 ms
+OBJ import of 'shoes01.obj' took 2.58 ms
+OBJ import of 'base.obj' took 15.15 ms
+OBJ import of 'high-poly.obj' took 1.92 ms
+OBJ import of 'eyelashes01.obj' took 1.04 ms
+OBJ import of 'eyebrow001.obj' took 0.92 ms
+OBJ import of 'tongue01.obj' took 0.67 ms
+OBJ import of 'teeth_base.obj' took 3.36 ms
+OBJ import of 'short04_black.obj' took 3.59 ms
+OBJ import of 'male_casualsuit03.obj' took 5.42 ms
+OBJ import of 'shoes05.obj' took 2.96 ms
+OBJ import of 'base.obj' took 15.75 ms
+OBJ import of 'high-poly.obj' took 1.81 ms
+OBJ import of 'eyelashes01.obj' took 0.64 ms
+OBJ import of 'eyebrow001.obj' took 0.64 ms
+OBJ import of 'tongue01.obj' took 0.84 ms
+OBJ import of 'teeth_base.obj' took 2.91 ms
+OBJ import of 'short01_black.obj' took 5.04 ms
+OBJ import of 'male_worksuit01.obj' took 6.13 ms
+OBJ import of 'shoes01.obj' took 1.93 ms
+OBJ import of 'base.obj' took 13.40 ms
+OBJ import of 'high-poly.obj' took 1.38 ms
+OBJ import of 'eyelashes01.obj' took 0.58 ms
+OBJ import of 'eyebrow001.obj' took 0.45 ms
+OBJ import of 'tongue01.obj' took 0.47 ms
+OBJ import of 'teeth_base.obj' took 2.03 ms
+OBJ import of 'braid01_black.obj' took 2.38 ms
+OBJ import of 'female_elegantsuit01.obj' took 2.00 ms
+OBJ import of 'shoes04.obj' took 1.46 ms
+OBJ import of 'base.obj' took 7.03 ms
+OBJ import of 'high-poly.obj' took 1.04 ms
+OBJ import of 'eyelashes01.obj' took 0.40 ms
+OBJ import of 'eyebrow001.obj' took 0.36 ms
+OBJ import of 'tongue01.obj' took 0.40 ms
+OBJ import of 'teeth_base.obj' took 1.69 ms
+OBJ import of 'short02_black.obj' took 1.11 ms
+OBJ import of 'male_casualsuit01.obj' took 4.35 ms
+OBJ import of 'shoes05.obj' took 0.96 ms
+
+Blender quit

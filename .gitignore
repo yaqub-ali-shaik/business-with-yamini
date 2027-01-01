@@ -1,0 +1,13 @@
+.env
+.venvs/
+.media-download/
+node_modules/
+__pycache__/
+.DS_Store
+._*
+frame-links.json
+/Telugu-Business-Reels/blender/out/
+/Business with Yamini/Business with Yamini - YouTube/engine/public/*/audio
+/Business with Yamini/Business with Yamini - YouTube/engine/public/*/brand
+/Business with Yamini/Business with Yamini - YouTube/engine/public/*/footage
+/Business with Yamini/Business with Yamini - YouTube/engine/public/*/scenes

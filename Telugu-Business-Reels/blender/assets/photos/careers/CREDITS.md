@@ -1,0 +1,15 @@
+# Photos from Wikimedia Commons
+- amazon_gachibowli.jpg: Amazon Office, Gachobowli, Hyderabad, India.jpg / Nokib Sarkar / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Amazon_Office,_Gachobowli,_Hyderabad,_India.jpg
+- amazon_spheres.jpg: 2024-12-21, Amazon Spheres (Seattle), 154843.jpg / Steven Pavlov / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:2024-12-21,_Amazon_Spheres_(Seattle),_154843.jpg
+- amazon_spheres2.jpg: Amazon Spheres 2018.jpg / Andy Li / CC0 / https://commons.wikimedia.org/wiki/File:Amazon_Spheres_2018.jpg
+- blr_vidhana.jpg: Vidhana Soudha LE.jpg / DeepanjanGhosh / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Vidhana_Soudha_LE.jpg
+- blr_ub.jpg: Bangalore Skyline (UB City) (8082053923).jpg / Ashwin Kumar from Bangalore, India / CC BY-SA 2.0 / https://commons.wikimedia.org/wiki/File:Bangalore_Skyline_(UB_City)_(8082053923).jpg
+- hyd_bridge.jpg: Aerial view of Durgam cheruvu cable bridge.jpg / iMahesh / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Aerial_view_of_Durgam_cheruvu_cable_bridge.jpg
+- hyd_aerial.jpg: Aerial view of Durgam cheruvu and Hitech CIty.jpg / iMahesh / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Aerial_view_of_Durgam_cheruvu_and_Hitech_CIty.jpg
+- hyd_charminar.jpg: Charminar-Hyderabad.jpg / Mdyasser / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Charminar-Hyderabad.jpg
+- blr_tower.jpg: Vidhana Soudha (Bengaluru) - Symmetrical view of the central dome rising behind a tiered corner pavilion tower.jpg / iMahesh / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Vidhana_Soudha_(Bengaluru)_-_Symmetrical_view_of_the_central_dome_rising_behind_a_tiered_corner_pavilion_tower.jpg
+- chn_central.jpg: Chennai Central railway station building vrvbaan042k24 (5).jpg / Vinayaraj / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Chennai_Central_railway_station_building_vrvbaan042k24_(5).jpg
+- chn_central2.jpg: Chennai Central railway station building vrvbaan042k24 (2).jpg / Vinayaraj / CC BY-SA 4.0 / https://commons.wikimedia.org/wiki/File:Chennai_Central_railway_station_building_vrvbaan042k24_(2).jpg
+- chn_bridge.jpg: Chennai Napier bridge 2022.jpg / Casual clicks / CC0 / https://commons.wikimedia.org/wiki/File:Chennai_Napier_bridge_2022.jpg
+- logo_a.svg: Amazon logo.svg / Amazon.com, Inc. / Public domain / https://commons.wikimedia.org/wiki/File:Amazon_logo.svg
+- logo_b.svg: Amazon 2024.svg / Amazon.com, Inc., Koto, and NaN (typeface creator) / Public domain / https://commons.wikimedia.org/wiki/File:Amazon_2024.svg

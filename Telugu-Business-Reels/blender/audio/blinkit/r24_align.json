@@ -1,0 +1,812 @@
+[
+{
+"word": "Ten",
+"start": 0.1,
+"end": 0.26,
+"score": -0.39
+},
+{
+"word": "minutes",
+"start": 0.34,
+"end": 0.68,
+"score": -0.79
+},
+{
+"word": "లో",
+"start": 0.74,
+"end": 0.88,
+"score": -0.0
+},
+{
+"word": "ఇంటికి",
+"start": 1.02,
+"end": 1.3,
+"score": -0.1
+},
+{
+"word": "తెచ్చే",
+"start": 1.34,
+"end": 1.64,
+"score": -0.02
+},
+{
+"word": "Blinkit",
+"start": 1.68,
+"end": 2.06,
+"score": -0.36
+},
+{
+"word": "కి,",
+"start": 2.18,
+"end": 2.26,
+"score": -0.01
+},
+{
+"word": "ఒక్క",
+"start": 2.76,
+"end": 3.02,
+"score": -0.0
+},
+{
+"word": "order",
+"start": 3.16,
+"end": 3.36,
+"score": -1.57
+},
+{
+"word": "మీద",
+"start": 3.4,
+"end": 3.56,
+"score": -0.02
+},
+{
+"word": "ఎంత",
+"start": 3.62,
+"end": 3.78,
+"score": -0.01
+},
+{
+"word": "మిగులుతుంది?",
+"start": 3.82,
+"end": 4.32,
+"score": -0.14
+},
+{
+"word": "దాదాపు",
+"start": 4.74,
+"end": 5.14,
+"score": -0.04
+},
+{
+"word": "five",
+"start": 5.22,
+"end": 5.44,
+"score": -2.8
+},
+{
+"word": "rupees.",
+"start": 5.46,
+"end": 5.76,
+"score": -1.24
+},
+{
+"word": "Average",
+"start": 6.26,
+"end": 6.58,
+"score": -1.02
+},
+{
+"word": "order",
+"start": 6.64,
+"end": 6.84,
+"score": -1.64
+},
+{
+"word": "five",
+"start": 6.88,
+"end": 7.06,
+"score": -3.93
+},
+{
+"word": "hundred",
+"start": 7.08,
+"end": 7.28,
+"score": -6.44
+},
+{
+"word": "twenty",
+"start": 7.32,
+"end": 7.52,
+"score": -4.47
+},
+{
+"word": "rupees",
+"start": 7.58,
+"end": 7.84,
+"score": -1.58
+},
+{
+"word": "ఉంటే,",
+"start": 7.9,
+"end": 8.22,
+"score": -0.01
+},
+{
+"word": "items,",
+"start": 8.76,
+"end": 9.18,
+"score": -0.32
+},
+{
+"word": "delivery,",
+"start": 9.44,
+"end": 9.86,
+"score": -0.66
+},
+{
+"word": "store",
+"start": 10.28,
+"end": 10.6,
+"score": -1.4
+},
+{
+"word": "ఖర్చులు",
+"start": 10.62,
+"end": 11.04,
+"score": -0.03
+},
+{
+"word": "అన్నీ",
+"start": 11.18,
+"end": 11.5,
+"score": -0.12
+},
+{
+"word": "పోయాక",
+"start": 11.52,
+"end": 11.9,
+"score": -0.05
+},
+{
+"word": "మిగిలేది",
+"start": 11.96,
+"end": 12.32,
+"score": -0.53
+},
+{
+"word": "అంతే.",
+"start": 12.34,
+"end": 12.62,
+"score": -0.25
+},
+{
+"word": "But",
+"start": 12.96,
+"end": 13.02,
+"score": -3.59
+},
+{
+"word": "ఈ",
+"start": 13.16,
+"end": 13.22,
+"score": -0.21
+},
+{
+"word": "July",
+"start": 13.26,
+"end": 13.56,
+"score": -0.58
+},
+{
+"word": "నుంచి",
+"start": 13.64,
+"end": 13.86,
+"score": -0.01
+},
+{
+"word": "September",
+"start": 13.94,
+"end": 14.42,
+"score": -0.55
+},
+{
+"word": "వరకు,",
+"start": 14.46,
+"end": 14.76,
+"score": -0.01
+},
+{
+"word": "అదే",
+"start": 15.2,
+"end": 15.46,
+"score": -0.01
+},
+{
+"word": "Blinkit",
+"start": 15.54,
+"end": 15.94,
+"score": -0.37
+},
+{
+"word": "one",
+"start": 16.2,
+"end": 16.42,
+"score": -1.92
+},
+{
+"word": "eighty",
+"start": 16.44,
+"end": 16.58,
+"score": -7.0
+},
+{
+"word": "four",
+"start": 16.64,
+"end": 16.8,
+"score": -3.2
+},
+{
+"word": "crores",
+"start": 16.88,
+"end": 17.16,
+"score": -1.17
+},
+{
+"word": "operating",
+"start": 17.34,
+"end": 17.72,
+"score": -1.16
+},
+{
+"word": "profit",
+"start": 17.74,
+"end": 18.02,
+"score": -1.74
+},
+{
+"word": "చూపించింది.",
+"start": 18.08,
+"end": 18.64,
+"score": -0.03
+},
+{
+"word": "Last",
+"start": 19.06,
+"end": 19.38,
+"score": -0.42
+},
+{
+"word": "year",
+"start": 19.48,
+"end": 19.62,
+"score": -0.3
+},
+{
+"word": "ఇదే",
+"start": 19.74,
+"end": 19.94,
+"score": -0.01
+},
+{
+"word": "time",
+"start": 20.02,
+"end": 20.28,
+"score": -1.25
+},
+{
+"word": "లో",
+"start": 20.32,
+"end": 20.46,
+"score": -0.02
+},
+{
+"word": "one",
+"start": 20.64,
+"end": 20.78,
+"score": -3.3
+},
+{
+"word": "fifty",
+"start": 20.82,
+"end": 21.08,
+"score": -3.55
+},
+{
+"word": "six",
+"start": 21.12,
+"end": 21.26,
+"score": -3.15
+},
+{
+"word": "crores",
+"start": 21.38,
+"end": 21.7,
+"score": -0.95
+},
+{
+"word": "loss.",
+"start": 21.78,
+"end": 22.06,
+"score": -0.57
+},
+{
+"word": "ఎలా",
+"start": 22.54,
+"end": 22.74,
+"score": -0.15
+},
+{
+"word": "మారింది?",
+"start": 22.76,
+"end": 23.16,
+"score": -0.01
+},
+{
+"word": "మొదటిది,",
+"start": 23.68,
+"end": 24.12,
+"score": -0.06
+},
+{
+"word": "orders.",
+"start": 24.48,
+"end": 24.8,
+"score": -1.05
+},
+{
+"word": "Three",
+"start": 25.1,
+"end": 25.28,
+"score": -2.4
+},
+{
+"word": "months",
+"start": 25.36,
+"end": 25.62,
+"score": -2.04
+},
+{
+"word": "లో",
+"start": 25.7,
+"end": 25.84,
+"score": -0.01
+},
+{
+"word": "దాదాపు",
+"start": 25.98,
+"end": 26.4,
+"score": -0.04
+},
+{
+"word": "forty",
+"start": 26.6,
+"end": 27.0,
+"score": -1.02
+},
+{
+"word": "crore",
+"start": 27.1,
+"end": 27.36,
+"score": -1.11
+},
+{
+"word": "orders.",
+"start": 27.4,
+"end": 27.72,
+"score": -0.89
+},
+{
+"word": "Five",
+"start": 28.12,
+"end": 28.34,
+"score": -2.76
+},
+{
+"word": "rupees",
+"start": 28.36,
+"end": 28.6,
+"score": -1.58
+},
+{
+"word": "చిన్నదే,",
+"start": 28.66,
+"end": 29.06,
+"score": -0.01
+},
+{
+"word": "but",
+"start": 29.4,
+"end": 29.5,
+"score": -1.73
+},
+{
+"word": "forty",
+"start": 29.62,
+"end": 29.94,
+"score": -1.15
+},
+{
+"word": "crores",
+"start": 30.0,
+"end": 30.24,
+"score": -1.46
+},
+{
+"word": "తో",
+"start": 30.3,
+"end": 30.38,
+"score": -0.15
+},
+{
+"word": "multiply",
+"start": 30.42,
+"end": 30.78,
+"score": -0.92
+},
+{
+"word": "చేస్తే",
+"start": 30.84,
+"end": 31.12,
+"score": -0.05
+},
+{
+"word": "చిన్నది",
+"start": 31.16,
+"end": 31.44,
+"score": -0.22
+},
+{
+"word": "కాదు.",
+"start": 31.48,
+"end": 31.7,
+"score": -0.04
+},
+{
+"word": "రెండోది,",
+"start": 32.2,
+"end": 32.64,
+"score": -0.02
+},
+{
+"word": "మనం",
+"start": 33.04,
+"end": 33.26,
+"score": -0.03
+},
+{
+"word": "notice",
+"start": 33.34,
+"end": 33.66,
+"score": -1.52
+},
+{
+"word": "చేయని",
+"start": 33.78,
+"end": 34.06,
+"score": -0.12
+},
+{
+"word": "ads.",
+"start": 34.2,
+"end": 34.42,
+"score": -0.25
+},
+{
+"word": "మీరు",
+"start": 34.8,
+"end": 34.98,
+"score": -0.0
+},
+{
+"word": "chips",
+"start": 35.04,
+"end": 35.34,
+"score": -0.5
+},
+{
+"word": "అని",
+"start": 35.38,
+"end": 35.5,
+"score": -0.09
+},
+{
+"word": "search",
+"start": 35.56,
+"end": 35.82,
+"score": -0.79
+},
+{
+"word": "చేస్తే,",
+"start": 35.86,
+"end": 36.28,
+"score": -0.01
+},
+{
+"word": "పైన",
+"start": 36.68,
+"end": 36.96,
+"score": -0.11
+},
+{
+"word": "కనిపించే",
+"start": 37.0,
+"end": 37.5,
+"score": -0.12
+},
+{
+"word": "కొన్ని",
+"start": 37.54,
+"end": 37.76,
+"score": -0.14
+},
+{
+"word": "items,",
+"start": 37.94,
+"end": 38.32,
+"score": -0.42
+},
+{
+"word": "ఆ",
+"start": 38.66,
+"end": 38.74,
+"score": -0.05
+},
+{
+"word": "brand",
+"start": 38.8,
+"end": 39.1,
+"score": -0.63
+},
+{
+"word": "pay",
+"start": 39.2,
+"end": 39.32,
+"score": -1.9
+},
+{
+"word": "చేసింది",
+"start": 39.38,
+"end": 39.72,
+"score": -0.0
+},
+{
+"word": "కాబట్టే",
+"start": 39.76,
+"end": 40.18,
+"score": -0.07
+},
+{
+"word": "అక్కడ",
+"start": 40.2,
+"end": 40.42,
+"score": -0.77
+},
+{
+"word": "ఉంటాయి.",
+"start": 40.44,
+"end": 40.7,
+"score": -0.48
+},
+{
+"word": "So",
+"start": 41.06,
+"end": 41.14,
+"score": -0.05
+},
+{
+"word": "next",
+"start": 41.24,
+"end": 41.5,
+"score": -0.96
+},
+{
+"word": "time",
+"start": 41.52,
+"end": 41.76,
+"score": -1.25
+},
+{
+"word": "పైన",
+"start": 41.86,
+"end": 42.1,
+"score": -0.2
+},
+{
+"word": "కనిపించిన",
+"start": 42.14,
+"end": 42.6,
+"score": -0.13
+},
+{
+"word": "first",
+"start": 42.72,
+"end": 43.04,
+"score": -0.78
+},
+{
+"word": "item",
+"start": 43.2,
+"end": 43.38,
+"score": -0.99
+},
+{
+"word": "నే",
+"start": 43.44,
+"end": 43.52,
+"score": -0.4
+},
+{
+"word": "add",
+"start": 43.6,
+"end": 43.7,
+"score": -0.12
+},
+{
+"word": "చేయకండి.",
+"start": 43.76,
+"end": 44.2,
+"score": -0.06
+},
+{
+"word": "కొంచెం",
+"start": 44.54,
+"end": 44.88,
+"score": -0.31
+},
+{
+"word": "కిందకి",
+"start": 44.94,
+"end": 45.28,
+"score": -0.04
+},
+{
+"word": "scroll",
+"start": 45.32,
+"end": 45.64,
+"score": -0.94
+},
+{
+"word": "చేసి,",
+"start": 45.7,
+"end": 46.0,
+"score": -0.0
+},
+{
+"word": "price",
+"start": 46.38,
+"end": 46.68,
+"score": -1.45
+},
+{
+"word": "compare",
+"start": 46.7,
+"end": 46.98,
+"score": -1.95
+},
+{
+"word": "చేయండి.",
+"start": 47.06,
+"end": 47.42,
+"score": -0.12
+},
+{
+"word": "మీ",
+"start": 48.0,
+"end": 48.12,
+"score": -0.06
+},
+{
+"word": "ఇంట్లో",
+"start": 48.16,
+"end": 48.42,
+"score": -0.07
+},
+{
+"word": "రోజూ",
+"start": 48.48,
+"end": 48.8,
+"score": -0.18
+},
+{
+"word": "Blinkit",
+"start": 48.84,
+"end": 49.14,
+"score": -0.53
+},
+{
+"word": "open",
+"start": 49.26,
+"end": 49.44,
+"score": -0.63
+},
+{
+"word": "చేసే",
+"start": 49.48,
+"end": 49.74,
+"score": -0.05
+},
+{
+"word": "వాళ్ళకి",
+"start": 49.76,
+"end": 50.08,
+"score": -0.26
+},
+{
+"word": "ఈ",
+"start": 50.18,
+"end": 50.26,
+"score": -0.01
+},
+{
+"word": "video",
+"start": 50.28,
+"end": 50.52,
+"score": -1.92
+},
+{
+"word": "share",
+"start": 50.62,
+"end": 50.74,
+"score": -2.94
+},
+{
+"word": "చేయండి.",
+"start": 50.9,
+"end": 51.28,
+"score": -0.14
+},
+{
+"word": "మీ",
+"start": 51.62,
+"end": 51.74,
+"score": -0.09
+},
+{
+"word": "money",
+"start": 51.78,
+"end": 51.98,
+"score": -2.4
+},
+{
+"word": "save",
+"start": 52.06,
+"end": 52.14,
+"score": -4.32
+},
+{
+"word": "చేసే",
+"start": 52.3,
+"end": 52.6,
+"score": -0.01
+},
+{
+"word": "ఇలాంటి",
+"start": 52.66,
+"end": 52.98,
+"score": -0.03
+},
+{
+"word": "videos",
+"start": 53.0,
+"end": 53.32,
+"score": -1.88
+},
+{
+"word": "కోసం",
+"start": 53.38,
+"end": 53.64,
+"score": -0.01
+},
+{
+"word": "follow",
+"start": 53.7,
+"end": 54.0,
+"score": -1.9
+},
+{
+"word": "అవ్వండి.",
+"start": 54.02,
+"end": 54.72,
+"score": -0.13
+}
+]

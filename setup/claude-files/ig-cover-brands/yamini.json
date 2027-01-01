@@ -1,0 +1,22 @@
+{
+  "name": "Business with Yamini",
+  "language": "te",
+  "colors": {
+    "bg": "#0A0806",
+    "ink": "#F4EFE6",
+    "accent": "#F2BE4A",
+    "accent2": "#FF4D3F",
+    "muted": "#9A8F80",
+    "stroke": "#000000"
+  },
+  "fonts": {
+    "display": "Anton",
+    "body": "Montserrat",
+    "files": [
+      {"family": "Anton", "src": "__FONTS__/Anton-Regular.ttf"},
+      {"family": "Montserrat", "src": "__FONTS__/Montserrat.ttf", "weight": "100 900"},
+      {"family": "Noto Sans Telugu", "src": "__FONTS__/NotoSansTelugu.ttf", "weight": "100 900"}
+    ]
+  },
+  "notes": "Faceless Telugu business curiosity page. Dark warm black + money gold, red for money lost (same as the reels). 1-3 words, one object, no strips, cards or pale colours. Only real numbers from the video."
+}

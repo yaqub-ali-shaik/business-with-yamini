@@ -1,0 +1,19 @@
+/Users/shaikyaqubali/Desktop/Ali's Universe___of$$$/Telugu-Business-Reels/blender/scripts/numbers3d.py:79: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  sc.world.use_nodes = True
+/Users/shaikyaqubali/Desktop/Ali's Universe___of$$$/Telugu-Business-Reels/blender/scripts/numbers3d.py:103: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m = bpy.data.materials.new(name); m.use_nodes = True
+00:02.850  render           | Saved: '/Users/shaikyaqubali/Desktop/Ali's Universe___of$$$/Telugu-Business-Reels/blender/out/num_r13/f0106.png'
+00:03.365  render           | Saved: '/Users/shaikyaqubali/Desktop/Ali's Universe___of$$$/Telugu-Business-Reels/blender/out/num_r13/f0148.png'
+00:03.769  render           | Saved: '/Users/shaikyaqubali/Desktop/Ali's Universe___of$$$/Telugu-Business-Reels/blender/out/num_r13/f0196.png'
+00:04.116  render           | Saved: '/Users/shaikyaqubali/Desktop/Ali's Universe___of$$$/Telugu-Business-Reels/blender/out/num_r13/f0811.png'
+00:04.465  render           | Saved: '/Users/shaikyaqubali/Desktop/Ali's Universe___of$$$/Telugu-Business-Reels/blender/out/num_r13/f0901.png'
+00:04.763  render           | Saved: '/Users/shaikyaqubali/Desktop/Ali's Universe___of$$$/Telugu-Business-Reels/blender/out/num_r13/f1006.png'
+00:05.261  render           | Saved: '/Users/shaikyaqubali/Desktop/Ali's Universe___of$$$/Telugu-Business-Reels/blender/out/num_r13/f1081.png'
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20261010
+[INFO ] mpfb.init ..............................: Online access preference is not enabled. Not checking if MakeHuman is online.
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+NUMBERS r13 7 frames
+Blender 5.3.1 (hash 6dba84d904e6 built 2026-12-08 01:43:02)
+
+Blender quit
