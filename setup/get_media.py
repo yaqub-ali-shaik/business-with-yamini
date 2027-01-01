@@ -24,9 +24,14 @@ def get(name):
     return f
 if "--list" in sys.argv: [print(round(v[0] / 1e9, 2), "GB", k) for k, v in J["assets"].items()]; sys.exit()
 os.makedirs(T, exist_ok=True)
+q = subprocess.run(["gh", "release", "view", J["tag"], "-R", J["repo"], "--json", "assets"], capture_output=True, text=True, encoding="utf-8")
+if q.returncode: sys.exit("cannot open the repository, sign in with: gh auth login\n" + q.stderr)
+online = {a["name"] for a in json.loads(q.stdout)["assets"] if a["state"] == "uploaded"}; later = []
+have = lambda n: n in online or ok(os.path.join(T, n), J["assets"][n][0])
 for name in J["packs"]:                                     # normal packs: a zip, one entry per different file
     todo = {k: [p for p in v["paths"] if not ok(os.path.join(H, p), v["size"])] for k, v in J["packs"][name].items()}
     if not any(todo.values()): continue
+    if not have(name): later.append(name); print("not on GitHub yet, skipped:", name, flush=True); continue
     f = get(name)
     with zipfile.ZipFile(f) as z:
         for k, paths in todo.items():
@@ -38,10 +43,11 @@ for name in J["packs"]:                                     # normal packs: a zi
 for k, v in J["split"].items():                             # files over 2 GB come in pieces
     paths = [p for p in v["paths"] if not ok(os.path.join(H, p), v["size"])]
     if not paths: continue
+    if not all(map(have, v["parts"])): later += [n for n in v["parts"] if not have(n)]; print("not on GitHub yet, skipped:", paths[0], flush=True); continue
     fs = [get(n) for n in v["parts"]]; x = os.path.join(T, "one")
     with open(x, "wb") as b:
         for f in fs:
             with open(f, "rb") as a: shutil.copyfileobj(a, b, 1 << 20)
     place(x, paths, k); os.remove(x); [os.remove(f) for f in fs]; print("done", paths[0])
 if not os.listdir(T): os.rmdir(T)
-print("ALL MEDIA IN PLACE")
+print("ALL MEDIA IN PLACE" if not later else f"READY TO WORK. {len(later)} packs are still being uploaded from the Mac; run this again later to get them: " + ", ".join(later))
